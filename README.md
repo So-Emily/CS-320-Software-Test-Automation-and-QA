@@ -10,7 +10,7 @@ For Project One, I developed and tested three services for a customer's mobile a
 
 My final submission included **73 passing JUnit tests** and achieved **100% production code coverage**.
 
-### Project Two: Summary and Reflection Report\
+### Project Two: Summary and Reflection Report
 For Project Two, I reflected on my approach to software testing, the techniques I implemented, and how my mindset toward software quality evolved throughout the course.
 
 ## Skills and Technologies
